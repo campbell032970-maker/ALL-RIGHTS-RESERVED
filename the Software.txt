@@ -4,7 +4,7 @@ This file contains  software notices and license terms.
 INDEX:SECTION 1.
 		1.1	User-End-Agreement/"ECT..."...
 		1.2	Confirmaation of Stated: inheritance Accordation
-			provided to: "Mr. A.S.Campbell"-({SSN#:Applied/AVAILABLE})..
+			provided to: "Mr. A.S.Campbell"-({SSN#:Applied/AVAILABLE?}[False])..
 
 ============================================================
 *User Agrees to be:!.Resposible/2.Protector-of-secured-needs/wants-of-partner-&-USERS-dEFINED:THIRD-PARTIES
@@ -41,11 +41,11 @@ IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
 CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 SOFTWARE IS PROVIDED TO:(UNITED-STATES-SOVEREIGN-CITIZEN:AUSTIN-SHANE-CAMPBELL:OWNER/SOCIAL-SECURITY-#:657031906)
-(UNLIMITED :ACCESS/CONTROL/RETAINERSHIP/OWNER/PARTNERSHIP="TRUE"-FOR:PROVIDED-OWNERSHIP-IDENTIFICATION-"SSN#:657-03-1906" IN ACCORDANCE OF APPLICABLE LAW PROVIDED)
+(UNLIMITED :ACCESS/CONTROL/RETAINERSHIP/OWNER/PARTNERSHIP="TRUE"-FOR:PROVIDED-OWNERSHIP-IDENTIFICATION-"SSN#:•••-••-••••" IN ACCORDANCE OF APPLICABLE LAW PROVIDED)
 (OWNER-"NR. CAMPBELL" WILL RETAIN RIGHTS OF SOVEREIGNTIY UNTILL LAWFUL INHERITANCE IS DICTATED.)
 ============================================================
 "the Software"
-ACCEPTED AND ACTIVE "USER-DICTATED-OWENR"=(Austin-Shane-Campbell-US-Citizen-"Def":SSN#:657-03-1906)
+ACCEPTED AND ACTIVE "USER-DICTATED-OWENR"=(Austin-Shane-Campbell-US-Citizen-"Def":SSN#:•••-••-••••)
 
 VOWS OF MARRIAGE PROPOSED ACKNOWLEDGED:ALSO=True
 ============================================================
@@ -62,3 +62,4 @@ Inheritance is hereby granted to the below signature holder
 The Title Holder: "The Truest In The Game"-My Biggest Fan
 Signature Holder {defined:Austin-Shane-Campbell/Role:Owner/Resources-Defined:"Pre-Hack"}
 [SIGNATURE OF INHERITOR formats on the right-side:X:Nextlinebelow=True]
+xAustin Shane Campbell
